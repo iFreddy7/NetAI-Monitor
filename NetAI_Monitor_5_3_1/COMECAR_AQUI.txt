@@ -1,0 +1,27 @@
+﻿NETAI MONITOR 5.3.1 | COMO RODAR NO WINDOWS
+
+INSTALAÇÃO (uma vez)
+1. Clique com o botão direito no ZIP > Extrair Tudo. Abra a pasta NetAI_Monitor_5_3_1.
+2. Precisa do Python 3.12 de 64 bits com Tcl/Tk (python.org). Para conferir, no Prompt de Comando:
+   py -3.12 --version
+3. Dê dois cliques em PREPARAR_WINDOWS.bat e aguarde "Pronto" (precisa de internet).
+   Isso é feito uma vez POR PASTA: esta pasta nova precisa ser preparada de novo.
+4. Dê dois cliques em TESTAR.bat. Esperado: "Ran 50 tests ... OK".
+
+USO
+5. Dê dois cliques em ABRIR_APP.bat.
+6. Aba Equipamentos > + Adicionar equipamento (ex.: Roteador 192.168.0.1 porta 80; Cloudflare 1.1.1.1 porta 443).
+7. Clique em Iniciar (F5). A faixa no topo mostra a situação geral.
+
+TREINAR A IA
+8. Deixe o monitor rodando pelo menos 15 minutos sem mexer na rede e clique em Parar (F6).
+9. Selecione um equipamento na tabela > aba Inteligência artificial > Treinar IA > confirme o período.
+   Repita para cada equipamento. Ao Iniciar de novo, a coluna IA mostra Normal ou Fora do padrão.
+
+VALIDAÇÃO E COLETA PARA O TCC
+- VALIDAR_WINDOWS.bat: testes, laboratório e teste gráfico; gera RESULTADO_Windows_*.zip em
+  %USERPROFILE%\NetAI_Monitor_Deteccao\Diagnosticos
+- MARCAR_EVENTO.bat: registra com horário as quedas que você provocar (evidência para rotular).
+
+Os dados (banco, modelos de IA, exportações) ficam em %USERPROFILE%\NetAI_Monitor_Deteccao
+e são os mesmos para qualquer pasta do programa: nada do que já foi coletado se perde.
